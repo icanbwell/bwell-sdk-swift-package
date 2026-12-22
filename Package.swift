@@ -20,13 +20,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BWellSDK",
-            url: "https://artifacts.bwell.com/artifactory/bwell-sdk-swift-snapshot/com/bwell/bwell-sdk-swift/1.7.3-20261221.220407-778/BWellSDK-1.7.3-20261221.220407-778.xcframework.zip",
-            checksum: "111d418c72f395da2d3cb806e81ac63ad7732bcb812524b86252558f0b80a48a"
+            url: "https://artifacts.bwell.com/artifactory/bwell-sdk-swift-snapshot/com/bwell/bwell-sdk-swift/1.7.3-20261222.180319-784/BWellSDK-1.7.3-20261222.180319-784.xcframework.zip",
+            checksum: "e718607ae8a58bdeb0139d628d5899f62a8d0866a92eeb1f5d1ba811d8968a4a"
         ),
         .binaryTarget(
             name: "BWellHealthSync",
-            url: "https://artifacts.bwell.com/artifactory/bwell-sdk-swift-snapshot/com/bwell/bwell-sdk-swift/1.7.3-20261221.220407-778/BWellHealthSync-1.7.3-20261221.220407-778.xcframework.zip",
-            checksum: "544b0f7a75ca1d505682c8bb52958bab504a7ea842020e22727c96fd5776d941"
+            url: "https://artifacts.bwell.com/artifactory/bwell-sdk-swift-snapshot/com/bwell/bwell-sdk-swift/1.7.3-20261222.180319-784/BWellHealthSync-1.7.3-20261222.180319-784.xcframework.zip",
+            checksum: "ae2601abce24080c0bc6e8aeee57deac755be3207279b86d268a086a27ae0e65"
         )
     ]
 )
